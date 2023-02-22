@@ -3,7 +3,7 @@ Welcome to the Save-files-in-GitHub wiki!<br><br>
 # Table of Contents
 1. [Creating GitHub account](#creating-github-account)
 2. [Create  repository](#create--repository)
-3. [Upload your files in Github](#create--repository)
+3. [Upload your files in Github](#upload-your-files-in-github)
 
 ## Creating GitHub account
 First step is to make your GitHub account. 
