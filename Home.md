@@ -3,6 +3,6 @@ Let's consider the steps we should take to be able to download some files in Git
 
 ### Steps
 1. <a href = "https://github.com/Nata566/Save-files-in-GitHub/wiki/Make-your-GitHub-account"> Make your GitHub account </a>
-1. <a href = "адреса посилання"> Create a repository </a>
+1. <a href = "https://github.com/Nata566/Save-files-in-GitHub/wiki/Create-a-repository"> Create a repository </a>
 1. <a href = "адреса посилання"> Upload your files in GitHub </a>
 
